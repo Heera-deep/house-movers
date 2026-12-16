@@ -20,17 +20,36 @@ export function AnnouncementBanner({ visible, onClose }: AnnouncementBannerProps
           exit={{ opacity: 0, y: -24, height: 0, overflow: 'hidden' }}
           transition={{ duration: 0.28, ease: 'easeOut' }}
           style={{
-            background: 'linear-gradient(90deg, #062C17 0%, #0B4B27 50%, #0F5B2E 100%)',
-            borderTop: '2px solid rgba(226, 248, 236, 0.35)',
-            borderBottom: '1px solid rgba(0, 224, 90, 0.25)',
+            background: 'linear-gradient(90deg, #062C17 0%, #0B4B27 45%, #125E32 70%, #062C17 100%)',
+            borderTop: '2px solid rgba(253, 224, 71, 0.45)',
+            borderBottom: '1px solid rgba(0, 224, 90, 0.35)',
             color: '#FFFFFF',
             position: 'relative',
+            overflow: 'hidden',
             zIndex: 60,
           }}
         >
+          {/* Subtle animated festive light sheen */}
+          <motion.span
+            aria-hidden="true"
+            animate={{ x: ['-120%', '220%'] }}
+            transition={{ duration: 3.4, repeat: Infinity, repeatDelay: 2.2, ease: 'easeInOut' }}
+            style={{
+              position: 'absolute',
+              top: 0,
+              bottom: 0,
+              width: '32%',
+              background:
+                'linear-gradient(105deg, transparent 0%, rgba(253, 224, 71, 0.14) 50%, transparent 100%)',
+              pointerEvents: 'none',
+            }}
+          />
+
           <Box
             className="container-shell"
             sx={{
+              position: 'relative',
+              zIndex: 1,
               minHeight: 46,
               py: 0.75,
               display: 'flex',
@@ -42,8 +61,8 @@ export function AnnouncementBanner({ visible, onClose }: AnnouncementBannerProps
               textAlign: 'center',
             }}
           >
-            <Box sx={{ display: 'inline-flex', alignItems: 'center', gap: 1 }}>
-              <FestiveOfferIcon size={19} />
+            <Box sx={{ display: 'inline-flex', alignItems: 'center', gap: 1, flexWrap: 'wrap', justifyContent: 'center' }}>
+              <FestiveOfferIcon size={22} />
               <Typography
                 component="span"
                 sx={{
@@ -51,9 +70,30 @@ export function AnnouncementBanner({ visible, onClose }: AnnouncementBannerProps
                   fontWeight: 700,
                   fontSize: { xs: '0.8rem', sm: '0.875rem' },
                   letterSpacing: '0.01em',
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: 0.75,
+                  flexWrap: 'wrap',
+                  justifyContent: 'center',
                 }}
               >
-                {BUSINESS.announcement.badge}
+                <span>Christmas &amp; New Year Special:</span>
+                <Box
+                  component="span"
+                  sx={{
+                    px: 1.1,
+                    py: 0.2,
+                    borderRadius: '999px',
+                    backgroundColor: 'rgba(253, 224, 71, 0.18)',
+                    border: '1px solid rgba(253, 224, 71, 0.6)',
+                    color: '#FDE047',
+                    fontWeight: 800,
+                    fontSize: { xs: '0.78rem', sm: '0.84rem' },
+                    boxShadow: '0 0 14px rgba(253, 224, 71, 0.22)',
+                  }}
+                >
+                  10% OFF
+                </Box>
               </Typography>
             </Box>
 

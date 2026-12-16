@@ -133,30 +133,53 @@ export function Hero() {
               color: '#FFFFFF',
             }}
           >
-            {/* Festive Offer Pill with subtle frosted edge */}
+            {/* Highlighted Festive Offer Pill with animated shimmer & gift wobble */}
             <Box
               className="hero-stagger"
               sx={{
+                position: 'relative',
+                overflow: 'hidden',
                 display: 'inline-flex',
                 alignItems: 'center',
-                gap: 1.15,
-                px: 2,
-                py: 0.75,
+                gap: 1.25,
+                px: 2.25,
+                py: 0.85,
                 mb: 2.5,
                 borderRadius: '9999px',
-                background: 'linear-gradient(135deg, rgba(0, 224, 90, 0.18) 0%, rgba(255, 255, 255, 0.08) 100%)',
-                border: '1px solid rgba(220, 255, 234, 0.42)',
-                boxShadow: 'inset 0 1px 0 rgba(255, 255, 255, 0.35)',
-                color: '#E7FFF0',
+                background:
+                  'linear-gradient(135deg, rgba(0, 224, 90, 0.24) 0%, rgba(253, 224, 71, 0.14) 55%, rgba(255, 255, 255, 0.1) 100%)',
+                border: '1px solid rgba(253, 224, 71, 0.62)',
+                boxShadow:
+                  '0 8px 24px -6px rgba(0, 224, 90, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.4)',
+                color: '#FFFFFF',
                 fontFamily: 'var(--font-display)',
-                fontSize: { xs: '0.72rem', sm: '0.78rem' },
+                fontSize: { xs: '0.74rem', sm: '0.8125rem' },
                 fontWeight: 800,
                 letterSpacing: '0.05em',
                 textTransform: 'uppercase',
               }}
             >
-              <FestiveOfferIcon size={20} />
-              <span>{BUSINESS.hero.promoPill}</span>
+              <motion.span
+                aria-hidden="true"
+                animate={{ x: ['-130%', '240%'] }}
+                transition={{ duration: 3.2, repeat: Infinity, repeatDelay: 2.4, ease: 'easeInOut' }}
+                style={{
+                  position: 'absolute',
+                  top: 0,
+                  bottom: 0,
+                  width: '40%',
+                  background:
+                    'linear-gradient(105deg, transparent 0%, rgba(255, 255, 255, 0.24) 50%, transparent 100%)',
+                  pointerEvents: 'none',
+                }}
+              />
+              <FestiveOfferIcon size={23} />
+              <Box component="span" sx={{ position: 'relative', zIndex: 1 }}>
+                CHRISTMAS &amp; NEW YEAR SPECIAL:{' '}
+                <Box component="span" sx={{ color: '#FDE047', fontWeight: 900 }}>
+                  10% OFF YOUR MOVE
+                </Box>
+              </Box>
             </Box>
 
             {/* Primary H1 */}
