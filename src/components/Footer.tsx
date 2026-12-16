@@ -12,7 +12,7 @@ export function Footer() {
         backgroundColor: '#083A1E',
         color: '#FFFFFF',
         pt: { xs: 6, md: 8 },
-        pb: { xs: 10, md: 6 },
+        pb: { xs: 10, md: 9 },
         borderTop: '4px solid #00E05A',
       }}
     >
