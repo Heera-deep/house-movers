@@ -181,6 +181,40 @@ a {
   transform-origin: center;
 }
 
+/* Playful festive gift-box wobble + bounce burst */
+@keyframes giftWobble {
+  0%,
+  72%,
+  100% {
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
+  10% {
+    transform: translateY(-3.5px) scale(1.14) rotate(-12deg);
+  }
+  20% {
+    transform: translateY(-1px) scale(1.06) rotate(12deg);
+  }
+  30% {
+    transform: translateY(-3px) scale(1.14) rotate(-10deg);
+  }
+  40% {
+    transform: translateY(-1px) scale(1.05) rotate(9deg);
+  }
+  52% {
+    transform: translateY(-1.5px) scale(1.04) rotate(-4deg);
+  }
+}
+
+.festive-gift-wobble {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transform-origin: center bottom;
+  animation: giftWobble 2.6s ease-in-out infinite;
+  will-change: transform;
+}
+
 /* Swiper custom styling */
 .reviews-swiper {
   overflow: hidden;

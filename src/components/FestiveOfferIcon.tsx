@@ -16,27 +16,12 @@ export function FestiveOfferIcon({ size = 24 }: FestiveOfferIconProps) {
   const ribbonGradId = `giftRibbon-${uid}`;
 
   return (
-    <motion.span
+    <span
       aria-hidden="true"
-      animate={{
-        rotate: [0, -12, 12, -10, 9, -4, 0, 0],
-        y: [0, -3.5, -1, -3, -1, 0, 0, 0],
-        scale: [1, 1.15, 1.06, 1.15, 1.05, 1, 1, 1],
-      }}
-      transition={{
-        duration: 2.6,
-        repeat: Infinity,
-        times: [0, 0.12, 0.24, 0.36, 0.48, 0.6, 0.72, 1],
-        ease: 'easeInOut',
-      }}
+      className="festive-gift-wobble"
       style={{
-        display: 'inline-flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-        flexShrink: 0,
         width: size,
         height: size,
-        transformOrigin: 'center bottom',
       }}
     >
       <svg
@@ -113,6 +98,6 @@ export function FestiveOfferIcon({ size = 24 }: FestiveOfferIconProps) {
           style={{ transformOrigin: '4.8px 5.4px' }}
         />
       </svg>
-    </motion.span>
+    </span>
   );
 }

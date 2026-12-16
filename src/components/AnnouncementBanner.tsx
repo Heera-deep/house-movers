@@ -61,18 +61,26 @@ export function AnnouncementBanner({ visible, onClose }: AnnouncementBannerProps
               textAlign: 'center',
             }}
           >
-            <Box sx={{ display: 'inline-flex', alignItems: 'center', gap: 1, flexWrap: 'wrap', justifyContent: 'center' }}>
-              <FestiveOfferIcon size={22} />
+            <Box
+              sx={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: 0.9,
+                flexWrap: 'nowrap',
+                justifyContent: 'center',
+              }}
+            >
+              <FestiveOfferIcon size={21} />
               <Typography
                 component="span"
                 sx={{
                   fontFamily: 'var(--font-display)',
                   fontWeight: 700,
-                  fontSize: { xs: '0.8rem', sm: '0.875rem' },
+                  fontSize: { xs: '0.76rem', sm: '0.875rem' },
                   letterSpacing: '0.01em',
                   display: 'inline-flex',
                   alignItems: 'center',
-                  gap: 0.75,
+                  gap: 0.65,
                   flexWrap: 'wrap',
                   justifyContent: 'center',
                 }}
@@ -81,14 +89,15 @@ export function AnnouncementBanner({ visible, onClose }: AnnouncementBannerProps
                 <Box
                   component="span"
                   sx={{
-                    px: 1.1,
-                    py: 0.2,
+                    px: 1,
+                    py: 0.15,
                     borderRadius: '999px',
                     backgroundColor: 'rgba(253, 224, 71, 0.18)',
                     border: '1px solid rgba(253, 224, 71, 0.6)',
                     color: '#FDE047',
                     fontWeight: 800,
-                    fontSize: { xs: '0.78rem', sm: '0.84rem' },
+                    fontSize: { xs: '0.74rem', sm: '0.84rem' },
+                    whiteSpace: 'nowrap',
                     boxShadow: '0 0 14px rgba(253, 224, 71, 0.22)',
                   }}
                 >
