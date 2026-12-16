@@ -38,7 +38,7 @@ export function Footer() {
                 height={MEDIA.logoLight.height}
                 alt={MEDIA.logoLight.alt}
                 loading="lazy"
-                style={{ height: 54, width: 'auto' }}
+                style={{ height: 58, width: 'auto' }}
               />
             </Box>
 

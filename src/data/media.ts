@@ -25,14 +25,14 @@ export interface MediaAsset {
 export const MEDIA = {
   logoDark: {
     src: logoDark,
-    width: 520,
-    height: 176,
+    width: 548,
+    height: 161,
     alt: 'House Movers Melbourne Logo',
   },
   logoLight: {
     src: logoLight,
-    width: 520,
-    height: 176,
+    width: 548,
+    height: 161,
     alt: 'House Movers Melbourne Logo',
   },
   heroCrew: {
