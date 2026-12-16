@@ -1,4 +1,4 @@
-# House Movers Melbourne — Home Page Redesign
+# House Movers Melbourne — Home Page Redesigning
 
 A mobile-first, animated React + Vite single-page home page redesign for **House Movers Melbourne** (`https://housemoversmelbourne.com.au/`), keeping the exact business name, phone number, email, office address, services, reviews, suburbs, and FAQs from the live site.
 
